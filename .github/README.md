@@ -17,14 +17,18 @@
 
 ## Installation
 
-Install from GitHub and compile with Nuitka:
+AUR:
 
 ```bash
+yay -Sy dotctl
+```
+
+From Source:
+```
 git clone http://github.com/xZepyx/dotctl.git
 cd dotctl/src
-sudo pacman -S python-pipx patchelf
-pipx install nuitka
-~/.local/bin/nuitka --onefile --standalone --assume-yes-for-downloads dotctl.py
+# Install nuitka
+/path/to/nuitka --onefile --standalone --assume-yes-for-downloads dotctl.py
 mv dotctl.bin dotctl
 sudo mv dotctl /usr/bin/dotctl
 ```
